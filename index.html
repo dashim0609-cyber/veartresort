@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="7 гектаров природы, тишины, искусства и… отдыха на любой вкус." />
+    <title>Коттеджный парк-отель «VE art resort» | Загородный отдых в Подмосковье</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="season-summer">
+    <header class="site-header shell">
+      <a class="brand" href="#top" aria-label="парк-отель VE art resort">
+        <img class="brand-logo" src="assets/logo.png" alt="VE art resort" />
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#about">Только здесь!</a>
+        <a href="#rooms">ИДЕАЛЬНЫЙ ОТДЫХ</a>
+        <a href="#included">Что входит в стоимость проживания?</a>
+        <a href="#contacts">Схема проезда</a>
+      </nav>
+      <div class="header-actions">
+        <a class="phone-link" href="tel:+79252011009">+7 (925) 201-10-09</a>
+        <a class="button button-small button-outline" href="#booking">Забронировать номер</a>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" data-hero-image aria-hidden="true"></div>
+        <div class="hero-gradient" aria-hidden="true"></div>
+        <div class="hero-content shell">
+          <div class="hero-topline">
+            <span class="eyebrow" data-season-label>Лето в VE art resort</span>
+            <div class="season-switcher" aria-label="Выбор сезона">
+              <button class="season-button is-active" type="button" data-season="summer" aria-pressed="true">Лето</button>
+              <button class="season-button" type="button" data-season="winter" aria-pressed="false">Зима</button>
+            </div>
+          </div>
+          <div class="hero-copy">
+            <p class="hero-kicker">УЕДИНЕНИЕ · ТИШИНА · ИДЕАЛЬНАЯ ПРИРОДА · АРТ-ОБЪЕКТЫ</p>
+            <h1 id="hero-title">парк-отель<br /><em>VE art resort</em><br />★★★★</h1>
+            <p class="hero-description">7 гектаров природы, тишины, искусства и… отдыха на любой вкус.</p>
+            <p class="hero-description hero-service">КОМФОРТ и СЕРВИС · МАЛО ЛЮДЕЙ · МНОГО УСЛУГ · ВКУСНАЯ ЕДА</p>
+          </div>
+          <div class="hero-footnote"><span>143330, МО, Наро-Фоминский г.о., г. Верея</span><span>парк-отель VE art resort</span></div>
+        </div>
+      </section>
+
+      <section class="booking-section shell" id="booking" aria-labelledby="booking-title">
+        <div class="booking-intro">
+          <span class="section-label">Бронирование номеров</span>
+          <h2 id="booking-title">Получите гарантированное<br /><em>заселение ПРЯМО СЕЙЧАС!</em></h2>
+        </div>
+        <form class="booking-form" data-booking-url="https://veresort.ru/booking">
+          <label><span>Заезд</span><input type="date" name="checkin" required /></label>
+          <label><span>Выезд</span><input type="date" name="checkout" required /></label>
+          <label><span>Гости</span><select name="guests"><option>2 взрослых, 0 детей</option><option>1 взрослый, 0 детей</option><option>2 взрослых, 1 ребёнок</option><option>2 взрослых, 2 ребёнка</option></select></label>
+          <button class="button button-dark" type="submit">Найти номер <span>↗</span></button>
+        </form>
+      </section>
+
+      <section class="intro-section shell" id="about" aria-labelledby="about-title">
+        <div class="section-heading"><span class="section-label">Только здесь!</span><h2 id="about-title">УНИКАЛЬНОЕ СОЧЕТАНИЕ<br /><em>для Подмосковья</em></h2></div>
+        <div class="intro-body"><ul class="original-benefits"><li>малое число номеров и гостей, но при этом огромная инфраструктура</li><li>отдельные коттеджи, но при этом высокий уровень общего сервиса</li><li>полный пансион, но при этом ресторан и множество беседок барбекю</li><li>уединение на природе, но при этом и отличный семейный отдых</li><li>обширная территория, но при этом она вся ухоженная и безопасная</li><li>приезд с животными, но при этом любого размера и породы</li></ul><a class="text-link" href="#rooms">14 причин сказать «ДА» ! <span>↗</span></a></div>
+      </section>
+
+      <section class="rooms-section shell" id="rooms" aria-labelledby="rooms-title">
+        <div class="section-heading section-heading-row"><div><span class="section-label">14 причин сказать «ДА» !</span><h2 id="rooms-title">Листайте — здесь собран ваш<br /><em>ИДЕАЛЬНЫЙ ОТДЫХ</em></h2></div><a class="text-link" href="https://veresort.ru/booking">Забронировать номер <span>↗</span></a></div>
+        <div class="reasons-carousel" id="reasons-carousel" aria-label="14 причин сказать «ДА» !">
+          <button class="carousel-control carousel-control-prev" type="button" data-carousel-prev aria-label="Предыдущий слайд">‹</button>
+          <div class="reasons-viewport">
+            <div class="reasons-track" data-carousel-track>
+              <article class="room-card reasons-slide reasons-slide-01-left is-active"><div class="reasons-caption"><h3>Мечтаете о свежем воздухе?</h3><p>Парк-отель расположен в самом сердце природы. Окружен со всех сторон чистой рекой Протва и лесом. Сама территория – рукотворный хвойный парк с огромным фруктовым садом в 2 гектара.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-01-right"><div class="reasons-caption"><h3>Не хватает звуков живой природы?</h3><p>Здесь вместо городского шума - пение птиц и шелест листьев, убаюкивающий рокот водопада и плеск фонтанов, журчание ручьев и тихое поскрипывание водяной мельницы.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-02-left"><div class="reasons-caption"><h3>Цените приватность и тишину?</h3><p>Продуманная территория и небольшое число гостей создают атмосферу уединения без ощущения ярмарочного многолюдья, очередей, шума и суеты. Ничто и никто не будет вам мешать.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-02-right"><div class="reasons-caption"><h3>Хотите отдыхать на природе с комфортом?</h3><p>Для Вас - 48 просторных номеров в коттеджах, продуманных до мелочей. Большинство имеют свой собственный выход на территорию отеля.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-03-left"><div class="reasons-caption"><h3>Ищите место для отдыха всей семьей?</h3><p>Здесь каждый член семьи - от самых маленьких до взрослых - найдет занятие по душе в любое время года.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-03-right"><div class="reasons-caption"><h3>Считаете собаку частью семьи?</h3><p>Тогда можно приехать вместе с ней. В парк-отеле рады четвероногим гостям любых пород и любых размеров.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-04-left"><div class="reasons-caption"><h3>Любите вкусно поесть?</h3><p>Вас ждёт щедрый «шведский стол» на завтрак, обед и ужин, а для особенно гастрономических впечатлений - авторские блюда с особенной подачей в лаунж-баре и зимнем саду.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-04-right"><div class="reasons-caption"><h3>Снится аромат шашлыка на свежем воздухе?</h3><p>Для Вас - 10 уютных дизайнерских беседок с оборудованными зонами барбекю, где так приятно собраться с родными и друзьями.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-05-left"><div class="reasons-caption"><h3>Устали и хотите восстановить силы?</h3><p>Пять видов неповторимых бань и саун созданы именно для того, чтобы Вы смогли по-настоящему обновиться.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-05-right"><div class="reasons-caption"><h3>Хотите на отдыхе активно чем-то заняться?</h3><p>Удивительный бассейн, боулинг, спортивные площадки и уникальные настольные игры подарят Вам яркие и запоминающиеся эмоции.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-06-left"><div class="reasons-caption"><h3>Цените спокойствие и безопасность?</h3><p>Охраняемая территория, отсутствие посторонних и крытая парковка позволяют Вам полностью предаться отдыху и не беспокоиться за близких и автомобиль.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-06-right"><div class="reasons-caption"><h3>Ищете место для праздника?</h3><p>Пространства, атмосфера и возможности парк-отеля позволят провести событие любого формата и масштаба.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-07-left"><div class="reasons-caption"><h3>Ищете новых впечатлений?</h3><p>Здесь они ждут Вас на каждом шагу - в сотнях живописных полотен, необычных арт-объектах, дизайнерских находках и коллекции собственного антикварного салона.</p></div></article>
+              <article class="room-card reasons-slide reasons-slide-07-right"><div class="reasons-caption"><h3>Любите открывать новые места?</h3><p>Всего в нескольких минутах ходьбы Вас ждёт старинная Верея с её музеем, 6 действующими храмами и неповторимой атмосферой русского провинциального городка.</p></div></article>
+            </div>
+          </div>
+          <button class="carousel-control carousel-control-next" type="button" data-carousel-next aria-label="Следующий слайд">›</button>
+          <div class="carousel-dots" data-carousel-dots aria-label="Навигация по слайдам"></div>
+        </div>
+      </section>
+
+      <section class="included-section" id="included" aria-labelledby="included-title">
+        <div class="shell included-layout"><div class="territory-map-card"><img class="territory-map territory-scheme" src="assets/territory-scheme-generated.png" alt="Единая современная схема территории парк-отеля VE art resort с обозначениями объектов и легендой" /></div><div class="included-copy"><span class="section-label">Парк-отель «VE art resort»</span><h2 id="included-title">Что<br /><em>входит в стоимость проживания?</em></h2><div class="benefits-grid"><span>Завтрак, обед и ужин (полный пансион) — «шведский стол» (9.00/11.00, 13.00/15.00, 18.00/20.00)</span><span>Крытые плавательный бассейн и «лягушатник» для самых маленьких (махровые полотенца, шампунь, гель), летний пляж с настилом из лиственницы (лежаки, кресла, зонты, столы), бар (морс, компот и минеральная вода) (10:00–21:00)</span><span>Бильярд — русская пирамида и американский пул (11:00–20:00)</span><span>Множество уникальных настольных игр (11:00–20:00)</span><span>Настольный теннис (11:00–20:00)</span><span>Большие шахматы (11:00–20:00)</span><span>Открытые игровые площадки (детская, мини-гольф, баскетбол, волейбол, бадминтон, петанк, мини-футбол) (10:00–20:00)</span><span>Детский игровой зал (10:00–20:00)</span><span>Тренировочная теннисная стенка (10:00–20:00)</span><span>Прокат спортивного и игрового инвентаря (10:00–20:00)</span><span>Детская анимация</span><span>Уборка номера (ежедневно)</span><span>Индивидуальные депозитные сейфы на службе приёма (круглосуточно)</span><span>Предоставление медицинской аптечки (круглосуточно)</span><span>Крытая охраняемая автостоянка (круглосуточно)</span><span>Охрана территории (круглосуточно)</span><span>Бесплатный WI-FI</span></div></div></div>
+      </section>
+
+      <section class="final-cta shell" aria-labelledby="cta-title"><div><span class="section-label">14 причин сказать «ДА» !</span><h2 id="cta-title">Листайте — здесь собран ваш<br /><em>ИДЕАЛЬНЫЙ ОТДЫХ</em></h2></div><a class="button button-dark" href="#booking">Забронировать номер <span>↗</span></a></section>
+    </main>
+
+    <footer class="site-footer shell" id="contacts"><div class="footer-brand"><img class="brand-logo" src="assets/logo.png" alt="VE art resort" /></div><div><span class="footer-label">143330, МО, Наро-Фоминский г.о., г. Верея</span><p>Оферта<br />Прейскуранты<br />Правила<br />Включено в стоимость<br />Агентствам</p></div><div><span class="footer-label">Мы в соцсетях:</span><p>Политика конфиденциальности<br />Предупреждение<br />Пользовательское соглашение</p></div><div><span class="footer-label">Отель:</span><p><a href="tel:+79252011009">тел.: +7 (925) 201 1009</a><br /><a href="tel:+79015016013">тел.: +7 (901) 501 6013</a><br /><a href="tel:+74963467009">тел.: +7 (496) 346 7009</a><br /><a href="tel:+79096770708">тел.: +7 (909) 677 0708</a><br /><br />Режим работы: круглосуточно<br /><a href="mailto:welcome@veresort.ru">e-mail: welcome@veresort.ru</a><br /><br />Схема проезда</p></div><small class="copyright">2026 «VE art resort»<br />Официальный сайт<br />Все права защищены</small></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
