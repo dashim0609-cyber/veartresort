@@ -30,7 +30,7 @@ function setSeason(season) {
 
   body.classList.toggle('season-summer', season === 'summer');
   body.classList.toggle('season-winter', season === 'winter');
-  seasonLabel.textContent = asset.label;
+  if (seasonLabel) seasonLabel.textContent = asset.label;
 
   seasonButtons.forEach((button) => {
     const active = button.dataset.season === season;
@@ -88,3 +88,30 @@ carouselNext?.addEventListener('click', () => renderCarousel(carouselIndex + 1))
 renderCarousel(0);
 
 setSeason('summer');
+
+const currentPage = location.pathname.split('/').pop() || 'index.html';
+document.querySelectorAll('.main-nav a').forEach(link => {
+  if (link.getAttribute('href') === currentPage) link.setAttribute('aria-current', 'page');
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    nav?.classList.remove('is-open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    document.querySelectorAll('details[open]').forEach(item => item.removeAttribute('open'));
+  }
+});
+const viewport = document.querySelector('.reasons-viewport');
+let touchStart = null;
+viewport?.addEventListener('touchstart', event => { touchStart = event.changedTouches[0].clientX; }, {passive:true});
+viewport?.addEventListener('touchend', event => {
+  if (touchStart === null) return;
+  const delta = event.changedTouches[0].clientX - touchStart;
+  if (Math.abs(delta) > 50) renderCarousel(carouselIndex + (delta < 0 ? 1 : -1));
+  touchStart = null;
+}, {passive:true});
+const scheme = document.querySelector('.territory-scheme');
+if (scheme) {
+  const openScheme = () => window.open(scheme.src, '_blank', 'noopener');
+  scheme.addEventListener('click', openScheme);
+  scheme.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openScheme(); } });
+}
