@@ -13,7 +13,7 @@ const ref=m[1];if(/^(?:https?:|tel:|mailto:)/.test(ref))continue;
 const [filepart,anchor]=ref.split('#');const name=filepart.split('?')[0];assert(fs.existsSync(path.join(root,name)),`${file}: missing ${name}`);
 if(anchor){const target=fs.readFileSync(path.join(root,name),'utf8');assert(target.includes(`id="${anchor}"`),`${file}: missing anchor ${anchor}`)}
 }
-const stack=[];const voids=new Set(['meta','link','img','input','br','hr','source','area','wbr']);
+const stack=[];const voids=new Set(['meta','link','img','input','br','hr','source','area','wbr','col']);
 for(const t of html.matchAll(/<(\/)?([a-z][\w-]*)\b[^>]*>/gi)){let name=t[2].toLowerCase();if(voids.has(name)||t[0].endsWith('/>'))continue;if(t[1])assert.equal(stack.pop(),name,`${file}: tag mismatch ${name}`);else stack.push(name)}assert.equal(stack.length,0,`${file}: unclosed tags`);
 }
 for(const cssName of ['styles.css','revisions.css']){const css=fs.readFileSync(path.join(root,cssName),'utf8');for(const m of css.matchAll(/url\(['"]?([^)'"\s]+)/g)){if(m[1].startsWith('http'))continue;assert(fs.existsSync(path.join(root,m[1])),`missing CSS asset ${m[1]}`)}}
