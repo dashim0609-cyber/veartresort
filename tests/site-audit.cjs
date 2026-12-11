@@ -7,7 +7,7 @@ for(const file of pages){
 const html=fs.readFileSync(path.join(root,file),'utf8');
 const current=html.match(/<header[\s\S]*?<\/header>/)?.[0];assert(current,`header ${file}`);if(header)assert.equal(current,header,`shared header ${file}`);else header=current;
 assert(!html.includes('Листайте — здесь собран ваш'));
-assert(html.includes('revisions.css?v=20261209'));
+assert(html.includes('revisions.css?v=20261211'));
 for(const m of html.matchAll(/(?:src|href)="([^"#]+)"/g)){
 const ref=m[1];if(/^(?:https?:|tel:|mailto:)/.test(ref))continue;
 const [filepart,anchor]=ref.split('#');const name=filepart.split('?')[0];assert(fs.existsSync(path.join(root,name)),`${file}: missing ${name}`);

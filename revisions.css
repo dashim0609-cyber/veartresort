@@ -21,3 +21,26 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.035em}em{font-style:norm
 @media(max-width:700px){.promo{font-size:12px;padding:8px 16px;gap:14px}.promo span{max-width:235px}.promo a{white-space:nowrap}.site-header{min-height:76px;padding:10px 16px;gap:10px}.brand,.brand-logo{min-width:44px;width:44px;height:44px}.header-actions .button{padding:10px;font-size:11px}.hero{height:auto;min-height:620px}.hero-content{padding-top:50px;padding-bottom:30px}.hero h1{font-size:48px}.hero-footnote{font-size:12px}.hero-description{font-size:21px}.intro-section{grid-template-columns:1fr;gap:20px;padding-block:36px}.original-benefits{font-size:16px}.rooms-section{padding-block:24px}.reasons-slide{aspect-ratio:auto;min-height:560px}.reasons-caption{inset:auto 24px 34px}.reasons-caption h3{font-size:28px}.reasons-caption p{font-size:16px}.carousel-control{top:28%;width:40px;height:40px}.benefits-grid{grid-template-columns:1fr}.map-grid,.contact-layout{grid-template-columns:1fr}.map-grid iframe{height:320px}.site-footer{grid-template-columns:1fr 1fr;gap:24px}.footer-brand{grid-column:1/-1}.site-footer .contact-group{grid-column:1/-1}.content-grid{grid-template-columns:1fr}.page-hero{min-height:380px;padding:30px 20px}.page-cta{display:grid}.resort-statement{padding-bottom:36px}.booking-form{grid-template-columns:1fr}.booking-form label:nth-child(3),.booking-form .button{grid-column:auto}.territory-map-card{padding:0}.included-layout{padding-inline:16px}.page-section .section-heading>p{font-size:17px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 .footer-legal{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 24px;font-size:12px;border-top:1px solid var(--line);padding-top:18px}.site-footer .footer-legal a{margin:0}
+
+/* Руководитель: типографика, меню и порядок услуг. */
+@font-face{font-family:AkzidenzLight;src:url('assets/fonts/akzidenz-light.ttf') format('truetype');font-weight:300;font-display:swap}
+.promo{background:#e5e7e4;color:#252a27}
+.site-header{background:#c9ccc8;color:#252a27}
+.main-nav{font-size:clamp(12px,1vw,15px);font-weight:400;text-transform:uppercase}
+.main-nav>a:hover,.main-nav>a[aria-current=page]{color:#a94800}
+.main-nav>a:first-child{color:#bd2525;font-weight:700}
+.more-nav>div{background:#c9ccc8;color:#252a27}
+.hero-media,.season-summer .hero-media{background-image:url('https://veresort.ru/wp-content/uploads/2026/12/ve-art-resort-zima-noch-resepshn.webp')}
+.hero h1{color:#f6f8a5;letter-spacing:0}
+.hotel-type{font-family:AkzidenzLight,Arial,sans-serif;font-weight:300;font-size:.55em;letter-spacing:0}
+.resort-name{font-weight:400;font-size:1.55em;line-height:1.1}
+.hero-description{font-family:AkzidenzLight,Arial,sans-serif;font-weight:300;color:#f6f8a5;letter-spacing:0}
+.booking-intro h2,.section-heading h2,.included-copy h2,.reasons-caption h3{font-family:AkzidenzLight,Arial,sans-serif;font-weight:300;letter-spacing:0}
+.booking-intro h2 em,.section-heading h2 em,.included-copy h2 em{font-family:AkzidenzLight,Arial,sans-serif!important;font-weight:300}
+.section-label{color:#a94800}
+.rooms-section h2{max-width:none;white-space:normal;font-size:clamp(32px,4.6vw,72px)}
+.original-benefits{font-size:16px}
+.benefits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(6,auto);grid-auto-flow:column}
+.footer-legal,.copyright{font-size:14px}.site-footer .contact-group>a:not(.social-link){font-size:16px}.site-footer .contact-group>a[href^='tel:']{display:inline-flex;margin:5px 0}.site-footer .contact-group>a[href^='mailto:']{color:#a94800;font-weight:600}.site-footer h3{font-family:AkzidenzLight,Arial,sans-serif;font-weight:300}
+@media(max-width:1250px){.main-nav.is-open{background:#c9ccc8;color:#252a27}}
+@media(max-width:700px){.resort-name{font-size:1.12em}.hotel-type{font-size:.53em}.benefits-grid{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}.rooms-section h2{font-size:clamp(29px,7vw,46px)}}
