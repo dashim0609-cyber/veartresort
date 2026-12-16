@@ -90,6 +90,13 @@ renderCarousel(0);
 setSeason('summer');
 
 const currentPage = location.pathname.split('/').pop() || 'index.html';
+const moreMenu = document.querySelector('.more-nav');
+if (moreMenu) {
+  moreMenu.addEventListener('pointerenter', event => { if (event.pointerType === 'mouse') moreMenu.open = true; });
+  moreMenu.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') moreMenu.open = false; });
+  document.addEventListener('click', event => { if (!moreMenu.contains(event.target)) moreMenu.open = false; });
+  moreMenu.addEventListener('focusout', event => { if (!moreMenu.contains(event.relatedTarget)) moreMenu.open = false; });
+}
 document.querySelectorAll('.main-nav a').forEach(link => {
   if (link.getAttribute('href') === currentPage) link.setAttribute('aria-current', 'page');
 });
