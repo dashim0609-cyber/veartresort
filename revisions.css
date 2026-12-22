@@ -59,3 +59,26 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.035em}em{font-style:norm
 .review-services-heading{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:28px}.review-services-heading h2{font:300 clamp(28px,3vw,46px)/1.16 AkzidenzLight,Arial,sans-serif;letter-spacing:-.02em;margin:12px 0 0}.review-services-heading p{margin:0;max-width:330px;font-size:15px;line-height:1.55;color:#515852}
 .review-services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.review-service{background:#c9cdc6;border:1px solid #b7beb5;border-radius:12px;min-height:170px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;transition:background .2s,border-color .2s,transform .2s}.review-service:hover{background:#ecedea;border-color:#ee751c;transform:translateY(-3px)}.review-service:focus-visible{outline:3px solid #a94800;outline-offset:3px}.review-brand{font:400 clamp(24px,2.4vw,36px)/1.15 Akzidenz,Arial,sans-serif;color:#263c2d}.review-service-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#974000;font-size:14px;font-weight:600}.review-service-bottom span:last-child{font-size:22px;line-height:1}
 @media(max-width:700px){.review-services{padding-block:36px 44px}.review-services-heading{display:block}.review-services-heading p{margin-top:12px}.review-services-grid{grid-template-columns:1fr;gap:10px}.review-service{min-height:120px;padding:20px}}
+
+/* Компактные сервисы и карусель в две колонки. */
+.review-service{min-height:119px;padding:16px 24px;gap:12px}
+.review-brand{font-size:clamp(19.2px,1.92vw,28.8px)}
+.rooms-section{display:grid;grid-template-columns:minmax(230px, .75fr) minmax(0, 1.65fr);align-items:start;gap:clamp(28px,4vw,70px)}
+.rooms-section .section-heading{position:sticky;top:110px;padding-top:24px}
+.rooms-section h2{font-size:clamp(36px,4.1vw,64px);line-height:1.13}
+.reasons-carousel{min-width:0;margin-top:0}
+.reasons-slide{aspect-ratio:1.45;min-height:450px;max-height:none}
+.reasons-caption{inset:auto 8% 8%}.reasons-caption h3{font-size:clamp(25px,2.4vw,38px)}.reasons-caption p{font-size:clamp(15px,1.15vw,18px)}
+@media(max-width:900px){.rooms-section{display:block}.rooms-section .section-heading{position:static;padding-top:0}.reasons-carousel{margin-top:24px}}
+@media(max-width:700px){.review-service{min-height:84px;padding:12px 20px;gap:8px}.reasons-slide{aspect-ratio:auto;min-height:460px}}
+
+/* На телефонах показываем снимок полностью и выносим текст под него. */
+@media(max-width:700px){
+  .reasons-slide{background-size:0 0;background-color:#243329;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;padding-top:300px}
+  .reasons-slide::before{content:'';position:absolute;inset:0 0 auto;height:300px;background-image:inherit;background-size:contain;background-position:center;background-repeat:no-repeat}
+  .reasons-slide::after{display:none}
+  .reasons-caption{position:relative;inset:auto;padding:22px 24px 28px}
+  .reasons-caption h3{max-width:none;font-size:26px;line-height:1.2}
+  .reasons-caption p{max-width:none;font-size:16px;line-height:1.5}
+  .carousel-control{top:150px}
+}
