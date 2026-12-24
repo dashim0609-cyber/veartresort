@@ -98,3 +98,16 @@ h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.035em}em{font-style:norm
 .carousel-promise{font:300 clamp(19px,1.92vw,30px)/1.2 AkzidenzLight,Arial,sans-serif;color:#a94800;margin:0}
 @media(min-width:901px){.rooms-section .section-heading{text-align:center}.reasons-carousel{width:min(100%,520px);justify-self:center}.reasons-slide{aspect-ratio:3/4;min-height:0;background-size:contain;background-position:center;background-repeat:no-repeat;background-color:#243329}}
 .breadcrumbs{font:400 14px/1.5 Onest,Arial,sans-serif;color:#a94800;margin-bottom:24px}.breadcrumbs a{text-decoration:underline;text-underline-offset:3px}.page-hero .breadcrumbs{color:#fff}.page-hero .breadcrumbs a{display:inline}
+
+/* Горизонтальные исходные фотографии для компьютерной версии. */
+@media(min-width:901px){
+ .reasons-carousel{width:100%;justify-self:stretch}
+ .reasons-slide{aspect-ratio:3/2;min-height:0;background-size:contain;background-position:center;background-repeat:no-repeat}
+ .reasons-slide-01-left{background-image:url('assets/desktop/photo-1.webp')}.reasons-slide-01-right{background-image:url('assets/desktop/photo-2.webp')}
+ .reasons-slide-02-left{background-image:url('assets/desktop/photo-3.webp')}.reasons-slide-02-right{background-image:url('assets/desktop/photo-4.webp')}
+ .reasons-slide-03-left{background-image:url('assets/desktop/photo-5.webp')}.reasons-slide-03-right{background-image:url('assets/desktop/photo-6.webp')}
+ .reasons-slide-04-left{background-image:url('assets/desktop/photo-7.webp')}.reasons-slide-04-right{background-image:url('assets/desktop/photo-8.webp')}
+ .reasons-slide-05-left{background-image:url('assets/desktop/photo-9.webp')}.reasons-slide-05-right{background-image:url('assets/desktop/photo-10.webp')}
+ .reasons-slide-06-left{background-image:url('assets/desktop/photo-11.webp')}.reasons-slide-06-right{background-image:url('assets/desktop/photo-12.webp')}
+ .reasons-slide-07-left{background-image:url('assets/desktop/photo-13.webp')}.reasons-slide-07-right{background-image:url('assets/desktop/photo-14.webp')}
+}
